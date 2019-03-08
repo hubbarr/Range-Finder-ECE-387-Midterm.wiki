@@ -1,4 +1,4 @@
-# Welcome to the Range-Finder-ECE-387-Midterm wiki!
+# Welcome to the Ultrasonic-Range-Finder wiki!
 
 The chip that will be discussed in this project is the HC-SR04 Ultrasonic Range Finder Chip and it will be interfaced with a Raspberry Pi. I will provide links at the end to both Raspberry Pi and Arduino material relating to this chip. 
 
