@@ -69,7 +69,7 @@ The second project is the chip being used to determine if there is motion and if
 
 https://www.youtube.com/watch?v=2MHRqKVW_LY
 
-This project turns on an LED when motion is detected, while motion is being detected the light will stay on plus an additional amount of time after motion is detected to ensure the light does not shutoff prematurely. 
+This project turns on an LED when motion is detected within a designated range, while motion is being detected the light will stay on plus an additional amount of time after motion is detected to ensure the light does not shutoff prematurely. 
 
 The third project is a combination of range finding mixed with recording and displaying that data to create an image of the sensors surrounding. 
 
