@@ -48,7 +48,7 @@ The chip that will be discussed in this project is the HC-SR04 Ultrasonic Range 
 
 A picture of the wiring diagram is below:
 
-Insert picture of wiring
+
 
 ## Projects with Ultrasonic Range Finder
 
