@@ -49,7 +49,7 @@ The chip that will be discussed in this project is the HC-SR04 Ultrasonic Range 
 A picture of the wiring diagram is below:
 
 <p align="center">
-<img  src="https://github.com/hubbarr/Range-Finder-ECE-387-Midterm/blob/master/schematic.fzz">
+<img  src="https://github.com/hubbarr/Range-Finder-ECE-387-Midterm/blob/master/schematic.png">
 </p>
 
 ## Projects with Ultrasonic Range Finder
