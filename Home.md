@@ -68,6 +68,7 @@ The chip is determine the range of certain objects and displaying that range on 
 
 The second project is the chip being used to determine if there is motion and if there is to send a signal for the system to do something. 
 
+### Motion Detector Demo:
 https://www.youtube.com/watch?v=2MHRqKVW_LY
 
 This project turns on an LED when motion is detected within a designated range, while motion is being detected the light will stay on plus an additional amount of time after motion is detected to ensure the light does not shutoff prematurely. 
