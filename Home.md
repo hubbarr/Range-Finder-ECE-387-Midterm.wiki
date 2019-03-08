@@ -2,6 +2,10 @@
 
 The chip that will be discussed in this project is the HC-SR04 Ultrasonic Range Finder Chip and it will be interfaced with a Raspberry Pi. I will provide links at the end to both Raspberry Pi and Arduino material relating to this chip. 
 
+<p align="center">
+<img  src="https://github.com/hubbarr/Range-Finder-ECE-387-Midterm/blob/master/hcsr04.png">
+</p>
+
 ## A few fun facts about Ultrasonic waves before we dive into the chip itself and its applications: 
 
 * Ultrasonic waves are sound waves that are inaudible to the human ear but can be detected by electronic equipment.
@@ -17,9 +21,10 @@ The chip that will be discussed in this project is the HC-SR04 Ultrasonic Range 
 * This particular chip waits for a 10 μs signal before it transmits 
 * Once the trigger is received the chip emits 8 bursts of ultrasonic waves and the controller starts a timer. 
 * The receiver (microphone) listens for any waves that may have been reflected back.
-<p>
-<img src="https://github.com/hubbarr/Range-Finder-ECE-387-Midterm/blob/master/timing.png" style="align-center;">
+<p align="center">
+<img  src="https://github.com/hubbarr/Range-Finder-ECE-387-Midterm/blob/master/timing.png">
 </p>
+
 * If any waves are detected the controller stops the timer and the time is recorded.
 * Knowing the speed of sound through certain objects allows us to use a formula to determine how far away the detected object is. 
 * Speed = distance / time
