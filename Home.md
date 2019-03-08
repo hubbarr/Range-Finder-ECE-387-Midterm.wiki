@@ -62,7 +62,8 @@ I have coded several projects to try and cover the scopes of application for thi
 
 The first project is just the simple application of the chip as a range finder. 
 
-Insert video of rangefinder. 
+### Range Finder Demo:
+https://www.youtube.com/watch?v=raDYY_9vzSQ 
 
 The chip is determine the range of certain objects and displaying that range on screen. The range can be displayed in either metric or standard, it is really just a preference choice. 
 
