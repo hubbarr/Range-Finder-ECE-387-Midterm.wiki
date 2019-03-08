@@ -13,6 +13,11 @@ The chip that will be discussed in this project is the HC-SR04 Ultrasonic Range 
 * Ultrasonic sound waves are used by some animals for communication and navigation. 
 * Ultrasonic waves are used in every day life, more than most would realize. 
 
+<p align="center">
+<img  src="https://github.com/hubbarr/Range-Finder-ECE-387-Midterm/blob/master/echo.jpg">
+</p>
+
+
 ## How a ultrasonic range finder works:  
 
 * An Ultrasonic Range finder chip works by taking common principles of physics and applying them with electronic components. 
