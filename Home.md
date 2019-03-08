@@ -76,7 +76,7 @@ This project turns on an LED when motion is detected within a designated range, 
 
 The third project is a combination of range finding mixed with recording and displaying that data to create an image of the sensors surrounding. 
 
-Insert video of rotating sensor. 
+### Sonar System Demo:
 
 This project uses a servo motor (a stepper motor can be used as well with some code modifications) to capture data from a certain area and then plot this data to create an image. (Yes Batman did it first!)
 
