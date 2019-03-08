@@ -18,7 +18,7 @@ The chip that will be discussed in this project is the HC-SR04 Ultrasonic Range 
 * Once the trigger is received the chip emits 8 bursts of ultrasonic waves and the controller starts a timer. 
 * The receiver (microphone) listens for any waves that may have been reflected back.
 <p>
-<center> <img src="https://github.com/hubbarr/Range-Finder-ECE-387-Midterm/blob/master/timing.png"> </center>
+<img src="https://github.com/hubbarr/Range-Finder-ECE-387-Midterm/blob/master/timing.png" style="align-center;">
 </p>
 * If any waves are detected the controller stops the timer and the time is recorded.
 * Knowing the speed of sound through certain objects allows us to use a formula to determine how far away the detected object is. 
